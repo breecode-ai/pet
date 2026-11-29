@@ -128,6 +128,20 @@ Get-Process BreePet -ErrorAction SilentlyContinue        # 应能看到进程
 
 ---
 
+## 界面
+
+<p align="center">
+  <img src="assets/screenshots/installer.png" alt="安装界面" width="420">
+</p>
+<p align="center">双击安装，自动装好并启动</p>
+
+<p align="center">
+  <img src="assets/screenshots/settings-about.png" alt="设置 → 关于" width="720">
+</p>
+<p align="center">设置 → 关于：检查更新、QQ 群反馈</p>
+
+---
+
 ## 内测反馈
 
 当前是**内测版**，欢迎把问题和新功能想法直接丢给我们：
